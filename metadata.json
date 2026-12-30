@@ -1,0 +1,6 @@
+{
+  "name": "KareStüdyo",
+  "description": "Referans videoları analiz edip tamamen kod ile özgün viral videolar üreten, canlı aşama takipli ve şifreli web paneli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

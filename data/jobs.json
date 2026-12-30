@@ -1,0 +1,427 @@
+[
+  {
+    "id": "vid_my8tpt5n_bd4eb4",
+    "mode": "reference",
+    "title": "10 GB'lık Adam: Veri Kıtlığı Evreninde Holding Savaşı",
+    "userBrief": "",
+    "aspectRatio": "9:16",
+    "targetDurationSec": 45,
+    "themePreset": "auto",
+    "stage": "completed",
+    "progress": 100,
+    "stageMessage": "Tideframe stiliyle yeniden oluşturuldu (29.1 sn, 8/8 sesli sahne).",
+    "currentFrame": 873,
+    "totalFrames": 873,
+    "createdAt": "2026-12-29T14:50:51.995Z",
+    "updatedAt": "2026-12-30T17:45:16.689Z",
+    "sourceFile": "ref_1798555851927_f605e2a85698.mp4",
+    "sourceMeta": {
+      "originalName": "videoplayback.mp4",
+      "mimeType": "video/mp4",
+      "sizeBytes": 15038004,
+      "durationSec": 179.6,
+      "width": 360,
+      "height": 640,
+      "fps": 30,
+      "hasAudio": true
+    },
+    "keyframeFiles": [
+      "vid_my8tpt5n_bd4eb4_kf_1.jpg",
+      "vid_my8tpt5n_bd4eb4_kf_2.jpg",
+      "vid_my8tpt5n_bd4eb4_kf_3.jpg",
+      "vid_my8tpt5n_bd4eb4_kf_4.jpg"
+    ],
+    "logs": [
+      {
+        "timestamp": "2026-12-29T14:50:51.995Z",
+        "stage": "uploaded",
+        "message": "Referans video kaydedildi (14.3 MB)."
+      },
+      {
+        "timestamp": "2026-12-29T14:50:51.997Z",
+        "stage": "inspecting",
+        "message": "Video özellikleri okunuyor ve önizleme kareleri çıkarılıyor..."
+      },
+      {
+        "timestamp": "2026-12-29T14:50:52.600Z",
+        "stage": "analyzing",
+        "message": "Referans video izleniyor, kanca ve tempo mantığı analiz ediliyor..."
+      },
+      {
+        "timestamp": "2026-12-29T14:50:52.601Z",
+        "stage": "analyzing",
+        "message": "Referans video Gemini analiz servisine yükleniyor..."
+      },
+      {
+        "timestamp": "2026-12-29T14:50:55.684Z",
+        "stage": "analyzing",
+        "message": "Referans video işleniyor (kontrol 1)..."
+      },
+      {
+        "timestamp": "2026-12-29T14:50:59.776Z",
+        "stage": "analyzing",
+        "message": "Referans video işleniyor (kontrol 2)..."
+      },
+      {
+        "timestamp": "2026-12-29T14:51:03.943Z",
+        "stage": "analyzing",
+        "message": "Gemini Helium videoyu izleyip viral formülü çıkarıyor..."
+      },
+      {
+        "timestamp": "2026-12-29T14:53:44.936Z",
+        "stage": "scripting",
+        "message": "6 sahnelik özgün viral senaryo ve tipografi planı hazır."
+      },
+      {
+        "timestamp": "2026-12-29T14:53:44.938Z",
+        "stage": "audio_synth",
+        "message": "Kod ile özgün müzik ve geçiş efektleri sentezleniyor (suspense, 118 BPM)..."
+      },
+      {
+        "timestamp": "2026-12-29T14:53:46.379Z",
+        "stage": "rendering",
+        "message": "Sahneler çizilip MP4 olarak kodlanıyor (9:16 · 30fps)..."
+      },
+      {
+        "timestamp": "2026-12-29T14:54:22.512Z",
+        "stage": "finalizing",
+        "message": "Kapak görseli ve MP4 dosyası doğrulanıyor..."
+      },
+      {
+        "timestamp": "2026-12-29T14:54:22.513Z",
+        "stage": "completed",
+        "message": "Video hazır (45 sn · 36.1 sn içinde kodlandı)."
+      },
+      {
+        "timestamp": "2026-12-29T15:06:51.153Z",
+        "stage": "scripting",
+        "message": "Referans çizim tarzıyla 4 karakter ve 8 sahnelik özgün 2D animasyon senaryosu oluşturuldu."
+      },
+      {
+        "timestamp": "2026-12-29T15:06:51.153Z",
+        "stage": "audio_synth",
+        "message": "8/8 replik Türkçe karakter sesiyle üretildi ve dudak senkronu çıkarıldı."
+      },
+      {
+        "timestamp": "2026-12-29T15:06:51.153Z",
+        "stage": "completed",
+        "message": "2D çizgi animasyon hazır (29.1 sn · 8/8 replik seslendirildi)."
+      }
+    ],
+    "analysis": {
+      "hookStrategy": "İlk 3 saniyede otorite figürünün paniğe kapılması ve absürt bir değer çelişkisi üzerinden merak kancası kuruluyor. Koca bir bankada 10.000 TL'nin bulunmaması ve sistem hatası ekranı izleyiciye anında bu evrenin kuralları farklı sinyalini vererek kaydırmayı durduruyor.",
+      "pacingProfile": "Ortalama 2 ila 4 saniyede bir değişen hızlı diyalog ve tepki kesmeleri kullanılıyor. Mobil bankacılık arayüzü yakın planları gerilimi somutlaştırıyor; 50 kuruştan 26 liraya çıkan teklif savaşıyla ritim sürekli tırmanıyor ve son sahnede karanlık ofis kesmesiyle ani bir dramatik frene basılıyor.",
+      "visualStyle": "Kalın konturlu 2D çizgi animasyon dili, sıcak bej ve zümrüt yeşili kurumsal tonlarla birleşiyor. Ekranın alt orta bölgesinde kelimeleri vurgulayan yüksek kontrastlı beyaz ve sarı alt yazılar ile telefon ekranı grafik eklemeleri mobil okumayı maksimuma çıkarıyor.",
+      "viralFormula": "Bilişsel uyumsuzluk (lüks çatı katının 5 TL olduğu tersine çevrilmiş ekonomi), ezilen kahramanın beklenmedik üstünlüğü, kibirli zengine karşı anında sağlanan tatmin edici adalet ve gizemli patron sahnesiyle bırakılan açık uçlu bölüm sonu meraktan besleniyor.",
+      "targetAudience": "Türkiye'de Reels, Shorts ve TikTok tüketen 16-38 yaş arası; seri hikayeleri, ekonomik mizahı, güç dengesi tersine dönüşlerini ve hızlı tempolu animasyon skeçlerini seven kitle.",
+      "estimatedRetentionNote": "Absürt fiyatların yarattığı keşfetme arzusu ilk 10 saniyeyi kurtarıyor; IBAN transferi ve kalan bakiye ekranlarının yarattığı somut kanıt hissi izleyiciyi finale kadar tutuyor, sondaki gizemli emir ise yorum ve takip dönüşümünü tetikliyor."
+    },
+    "script": {
+      "styleKind": "cartoon_2d",
+      "title": "10 GB'lık Adam: Veri Kıtlığı Evreninde Holding Savaşı",
+      "conceptSummary": "Küresel veri çöküşünden sonra herkesin 50-100 MB ile hayatta kaldığı dünyada, mütevazı Rıza Amca 10 GB'lık çevrimdışı arşiviyle kibirli holding yöneticilerini şoke eder ve gizemli patronun radarına girer.",
+      "suggestedCaption": "Herkesin 50 MB ile yaşadığı dünyada Rıza Amca 10 GB çıkarırsa ne olur? #çizgifilm #komedi #animasyon",
+      "hashtags": [
+        "#veri",
+        "#gigabayt",
+        "#cizgifilm",
+        "#turkcekomedi",
+        "#animasyon",
+        "#terskose",
+        "#shorts",
+        "#kesfet"
+      ],
+      "musicMood": "suspense",
+      "bpm": 112,
+      "palette": {
+        "wallMain": "#E8DCB8",
+        "wallLower": "#265347",
+        "posterBg": "#FAF4E4",
+        "posterAccent": "#D94B43",
+        "ink": "#1B1510",
+        "captionFill": "#FFFFFF",
+        "captionHighlight": "#FFE14D",
+        "captionStroke": "#111111"
+      },
+      "characters": [
+        {
+          "id": "riza",
+          "name": "Rıza Amca",
+          "archetype": "elder_humble",
+          "voice": "Charon",
+          "voiceStyle": "Sakin, mütevazı ama derinden gelen güven verici yaşlı adam sesi",
+          "skinHex": "#E6B89C",
+          "hairHex": "#8C8F94",
+          "outfitHex": "#6B4423",
+          "accentHex": "#4A311D",
+          "shirtHex": "#EAE4D3",
+          "hasMustache": true,
+          "hasGlasses": true,
+          "hasSunglassesOnHead": false
+        },
+        {
+          "id": "pelin",
+          "name": "Pelin",
+          "archetype": "clerk_woman",
+          "voice": "Kore",
+          "voiceStyle": "İğneleyici, resmi ve küçümseyen gişe memuresi tonu",
+          "skinHex": "#F1C7B0",
+          "hairHex": "#3B2820",
+          "outfitHex": "#243B5E",
+          "accentHex": "#1AA6A6",
+          "shirtHex": "#FFFFFF",
+          "hasMustache": false,
+          "hasGlasses": false,
+          "hasSunglassesOnHead": false
+        },
+        {
+          "id": "kerem",
+          "name": "Kerem Bey",
+          "archetype": "exec_man",
+          "voice": "Puck",
+          "voiceStyle": "Hızlı, kibirli, yüksek egolu genç yönetici tonu",
+          "skinHex": "#E8BC9F",
+          "hairHex": "#1F1F24",
+          "outfitHex": "#1E2F4D",
+          "accentHex": "#C92A2A",
+          "shirtHex": "#F8F9FA",
+          "hasMustache": false,
+          "hasGlasses": false,
+          "hasSunglassesOnHead": true
+        },
+        {
+          "id": "patron",
+          "name": "Gölge Patron",
+          "archetype": "boss_shadow",
+          "voice": "Fenrir",
+          "voiceStyle": "Boğuk, otoriter, tehditkar ve gizemli bas ses",
+          "skinHex": "#2B2D33",
+          "hairHex": "#111216",
+          "outfitHex": "#14161A",
+          "accentHex": "#C92A2A",
+          "shirtHex": "#22252B",
+          "hasMustache": false,
+          "hasGlasses": false,
+          "hasSunglassesOnHead": false
+        }
+      ],
+      "shots": [
+        {
+          "id": "sh-b8bf1e78",
+          "order": 1,
+          "room": "bank_counter",
+          "framing": "two_shot",
+          "wallPosterTitle": "GÜNLÜK VERİ KURU",
+          "wallPosterBigText": "10 MB = LÜKS",
+          "wallBoardLabels": [
+            "100 MB SIN",
+            "FİBER YASA",
+            "ÇEVRİMDISI"
+          ],
+          "visibleCharIds": [
+            "riza",
+            "pelin"
+          ],
+          "speakerCharId": "pelin",
+          "dialogue": "Amca, bu ofiste giriş bile 20 MB.",
+          "emphasisWord": "20 MB",
+          "emotion": "smug",
+          "listenerEmotion": "neutral",
+          "pose": "stop_hand",
+          "startSec": 0.14,
+          "endSec": 3.88,
+          "audioDurationSec": 3.64
+        },
+        {
+          "id": "sh-646e94bf",
+          "order": 2,
+          "room": "bank_counter",
+          "framing": "closeup_speaker",
+          "wallPosterTitle": "VERİ BANKASI",
+          "wallPosterBigText": "KOTA AŞIMI YOK",
+          "wallBoardLabels": [
+            "GİŞE 1",
+            "KOTA KONTR"
+          ],
+          "visibleCharIds": [
+            "riza"
+          ],
+          "speakerCharId": "riza",
+          "dialogue": "Sorun değil kızım, cebimde yedek paket var.",
+          "emphasisWord": "paket",
+          "emotion": "neutral",
+          "listenerEmotion": "suspicious",
+          "pose": "hold_card",
+          "startSec": 3.88,
+          "endSec": 7.61,
+          "audioDurationSec": 3.64
+        },
+        {
+          "id": "sh-2a94afdb",
+          "order": 3,
+          "room": "office_desk",
+          "framing": "two_shot",
+          "wallPosterTitle": "MEGA HOLDİNG",
+          "wallPosterBigText": "50 MB ELİT",
+          "wallBoardLabels": [
+            "BANT PAYI",
+            "SUNUCU HİS"
+          ],
+          "visibleCharIds": [
+            "kerem",
+            "riza"
+          ],
+          "speakerCharId": "kerem",
+          "dialogue": "Güldürme beni, holding hissesi megabaytla alınmaz!",
+          "emphasisWord": "alınmaz",
+          "emotion": "smug",
+          "listenerEmotion": "neutral",
+          "pose": "arms_crossed",
+          "startSec": 7.61,
+          "endSec": 10.93,
+          "audioDurationSec": 3.22
+        },
+        {
+          "id": "sh-4733d4a5",
+          "order": 4,
+          "room": "office_desk",
+          "framing": "closeup_speaker",
+          "wallPosterTitle": "MEGA HOLDİNG",
+          "wallPosterBigText": "VERİ PİYASASI",
+          "wallBoardLabels": [
+            "SUNUCU A",
+            "SUNUCU B"
+          ],
+          "visibleCharIds": [
+            "riza"
+          ],
+          "speakerCharId": "riza",
+          "dialogue": "Tek tıkla tüm sunucunu satın alırım evlat.",
+          "emphasisWord": "sunucunu",
+          "emotion": "neutral",
+          "listenerEmotion": "angry",
+          "pose": "point",
+          "startSec": 10.93,
+          "endSec": 14.66,
+          "audioDurationSec": 3.64
+        },
+        {
+          "id": "sh-9813daa9",
+          "order": 5,
+          "room": "office_desk",
+          "framing": "two_shot",
+          "wallPosterTitle": "TRANSFER NOKTASI",
+          "wallPosterBigText": "MAX 100 MB",
+          "wallBoardLabels": [
+            "BEKLEYEN İ",
+            "FİBER HATT"
+          ],
+          "visibleCharIds": [
+            "pelin",
+            "kerem"
+          ],
+          "speakerCharId": "pelin",
+          "dialogue": "Hadi gönder bakalım, görelim şu dev paketini!",
+          "emphasisWord": "dev",
+          "emotion": "smug",
+          "listenerEmotion": "happy",
+          "pose": "hold_phone",
+          "startSec": 14.66,
+          "endSec": 18.39,
+          "audioDurationSec": 3.64
+        },
+        {
+          "id": "sh-94ccb05a",
+          "order": 6,
+          "room": "office_desk",
+          "framing": "phone_insert",
+          "wallPosterTitle": "VERİ BANKASI",
+          "wallPosterBigText": "10.0 GB",
+          "wallBoardLabels": [
+            "ANLIK TRAN",
+            "ONAYLI"
+          ],
+          "visibleCharIds": [
+            "kerem"
+          ],
+          "speakerCharId": "kerem",
+          "dialogue": "İmkansız! Bu ekranda on gigabayt mı yazıyor?",
+          "emphasisWord": "gigabayt",
+          "emotion": "shocked",
+          "listenerEmotion": "shocked",
+          "pose": "hold_phone",
+          "phoneAppTitle": "VERİ BANKASI TR",
+          "phoneBigValue": "10.0 GB",
+          "phoneSubLine": "Çevrimdışı Arşiv Aktarımı",
+          "phoneStatusText": "TRANSFER ONAYLANDI ✓",
+          "startSec": 18.39,
+          "endSec": 22.13,
+          "audioDurationSec": 3.64
+        },
+        {
+          "id": "sh-e7e2e96c",
+          "order": 7,
+          "room": "office_desk",
+          "framing": "two_shot",
+          "wallPosterTitle": "MEGA HOLDİNG",
+          "wallPosterBigText": "YENİ SAHİP",
+          "wallBoardLabels": [
+            "10 GB KRED",
+            "SİSTEM DEV"
+          ],
+          "visibleCharIds": [
+            "riza",
+            "kerem"
+          ],
+          "speakerCharId": "riza",
+          "dialogue": "Üstü kalsın, kendinize iki video açıp izlersiniz.",
+          "emphasisWord": "video",
+          "emotion": "happy",
+          "listenerEmotion": "worried",
+          "pose": "shrug",
+          "startSec": 22.13,
+          "endSec": 25.86,
+          "audioDurationSec": 3.64
+        },
+        {
+          "id": "sh-19a57baf",
+          "order": 8,
+          "room": "boss_office",
+          "framing": "single_center",
+          "wallPosterTitle": "KÜRESEL AĞ",
+          "wallPosterBigText": "KIRMIZI ALARM",
+          "wallBoardLabels": [
+            "GİZLİ DOSY",
+            "ARŞİV 01"
+          ],
+          "visibleCharIds": [
+            "patron"
+          ],
+          "speakerCharId": "patron",
+          "dialogue": "Bu adamı akşama masamda istiyorum!",
+          "emphasisWord": "masamda",
+          "emotion": "angry",
+          "listenerEmotion": "worried",
+          "pose": "point",
+          "startSec": 25.86,
+          "endSec": 29.09,
+          "audioDurationSec": 2.8
+        }
+      ]
+    },
+    "audioFile": "vid_my8tpt5n_bd4eb4_audio_v2_my8u8xx8.wav",
+    "outputFile": "vid_my8tpt5n_bd4eb4_out_v4_tideframe.mp4",
+    "posterFile": "vid_my8tpt5n_bd4eb4_poster_v4_tideframe.jpg",
+    "outputMeta": {
+      "sizeBytes": 5808380,
+      "durationSec": 29.1,
+      "width": 720,
+      "height": 1280,
+      "fps": 30,
+      "framesRendered": 873,
+      "renderElapsedSec": 27.8,
+      "voicedShots": 8
+    },
+    "completedAt": "2026-12-29T15:06:51.153Z"
+  }
+]
